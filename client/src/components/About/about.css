@@ -1,0 +1,116 @@
+/* src/about.css */
+
+.about-us {
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    padding: 20px;
+    color: #333;
+  }
+  
+  .hero {
+    margin-top: -5px;
+    background: url('https://cdn-ijofb.nitrocdn.com/URRIyzmTlCpHoqPJUmohXNMuFFQQtyCp/assets/images/optimized/rev-1b45964/transformastreetdog.org/wp-content/uploads/2022/06/roundImages.png') no-repeat center center;
+    background-size: cover;
+    padding: 150px 20px;
+    color: #fff;
+    position: relative;
+  }
+  
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 0;
+  }
+  
+  .hero h1,
+  .hero p {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .hero h1 {
+    font-size: 4em;
+    margin-bottom: 10px;
+    color: #ffdf00;
+  }
+  
+  .hero p {
+    font-size: 2em;
+  }
+  
+  .content {
+    margin: 40px 0;
+  }
+  
+  .content section {
+    margin-bottom: 40px;
+  }
+  
+  .content h2 {
+    font-size: 2.5em;
+    color: #f76c6c;
+  }
+  
+  .content p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .content ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .content ul li {
+    font-size: 1.2em;
+    margin: 10px 0;
+    padding-left: 30px;
+    position: relative;
+  }
+  
+  .team {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .team-member {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  
+  .team-member:hover {
+    transform: translateY(-10px);
+  }
+  
+  .team-member img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  
+  .team-member h3 {
+    margin: 10px 0 5px;
+    font-size: 1.5em;
+    color: #333;
+  }
+  
+  .team-member p {
+    font-size: 1.1em;
+    color: #777;
+  }
+  

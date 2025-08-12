@@ -1,0 +1,141 @@
+.contact-container {
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin:none;    
+  }
+  
+  .contact-heading-container {
+    margin-top: -5px;
+    background: url('https://www.pikpng.com/pngl/b/222-2225097_contact-us-contact-us-background-image-free-clipart.png') no-repeat center center;
+    background-size: cover;
+    height: 500px;
+    padding: 150px 20px;
+    color: #070707;
+    position: relative;
+}
+  .contact-heading-container>h1{
+    font-size: 90px;
+    margin-left: -800px;
+    margin-top: -100px;
+  }
+  .contact-heading-container>p{
+    font-size: 30px;
+    margin-left: -200px;
+    margin-top: -20px;
+  }
+  .contact-form-container {
+    padding: 20px;
+    width: 100%;
+    background-color: #0a0a0a;
+    position: relative;
+    height: 500px;
+     }
+  
+  .contact-form-sendmessage {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding: 20px;
+    background-color: #1f1f1f;
+    color: white;
+    margin-right: 10px;
+    text-align: start;
+    position: relative;
+    margin-top: -200px;
+  }
+  .contact-form-sendmessage>form{
+    width: 50%;
+  }
+  .contact-form-sendmessage h1 {
+    margin-bottom: 20px;
+  }
+  
+  .contact-form-sendmessage .input-box {
+    margin-bottom: 15px;
+    
+  }
+  
+  .contact-form-sendmessage .input-box label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .contact-form-sendmessage .input-box input,
+  .contact-form-sendmessage .input-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #333;
+    color: white;
+  }
+  
+  .contact-form-sendmessage .input-box input[type="text"],
+  .contact-form-sendmessage .input-box input[type="email"],
+  .contact-form-sendmessage .input-box input[type="tel"] {
+    height: 40px;
+  }
+  
+  .contact-form-sendmessage .input-box textarea {
+    height: 80px;
+  }
+  
+  .contact-form-sendmessage button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .contact-form-sendmessage button:hover{
+    background-color: rgb(85, 85, 243);
+  }
+  
+  .contact-info-container {
+display: flex;
+flex-direction: column;
+    padding: 20px;
+    background-color: #e47c0c;
+    color: white;
+    margin-left: 30px;
+    width: 50%;
+
+  }
+  
+  .contact-info-container h2 {
+    margin-bottom: 20px;
+  }
+  
+  .contact-info-container p {
+    text-align: center;
+    margin-top: 20%;
+    font-size: 25px;
+    margin-bottom: 20px;
+  }
+  .contact-info-container p a{
+    color: #e7dbdb;
+  }
+  .contact-info-container p a:hover{
+    color: #cac2c0;
+  }
+  .contact-info-container .social-icons {
+ margin-top: 30%;   
+
+}
+  
+ .contact-info-container .social-icons a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    justify-self: start;
+
+  } 
+  .contact-info-container .social-icons a:hover{
+    background-color: #ecae6d;
+  }
+
+
+  

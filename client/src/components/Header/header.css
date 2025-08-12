@@ -1,0 +1,87 @@
+.header-container {
+    padding: 20px 50px 70px 50px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.HeaderContainer-left {
+    width: 60vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header-title {
+    margin: 0%;
+    padding: 0%;
+    font-size: 70px;
+    line-height: 1.2;
+    font-weight: bold;
+    font-family: 'Preahvihear', sans-serif;
+  
+
+}
+
+.header-titlePlusPng {
+    margin-top: 10px ;
+
+}
+
+.header-second-para {
+    
+    font-size: 20px;
+    color: grey;
+    margin: 20px 0px 20px 0px;
+}
+
+.headerContainer-right {
+    padding-left: 10PX;
+    width: 40vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerContainer-right>img{
+    padding-top: 10px ;
+    height: 500px;
+    /* width: 400px; */
+}
+
+.adopt-btn>* {
+    text-decoration: none;
+}
+
+.Header-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px rgb(238, 217, 177) solid;
+    height: 42px;
+    width: 150px;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 20px;
+    background-color: orange;
+    color: white;
+    box-shadow: 1.5px 1.5px 3px rgb(97, 75, 75);
+    font-family: 'Preahvihear', sans-serif;
+}
+
+.Header-button:hover {
+    border: 2px rgb(233, 153, 33) solid;
+    background-color: rgb(226, 162, 42);
+    color:white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.Header-button>img {
+    margin-left: 10px;
+    height: 25px;
+}
+.Header-button>p{
+    margin-top: 16px;
+}

@@ -1,0 +1,109 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    /* background-color: rgb(207, 232, 224); */
+}
+.register-container{
+  width: 100%;
+    height: 200px;
+    background-color: rgb(72, 50, 3);
+     display: flex;
+    flex-direction: row;
+    color: rgb(243, 237, 210);
+    padding-top: 36px;
+    padding-left: 90px;
+    
+}
+
+.register-container>div>p{
+    font-size: 22px;
+    margin: 0px;
+    padding: 0px;
+  
+}
+.button-container{
+  margin-top: 10px;
+  margin-left: 200px;
+}
+.btn-btn-signup{
+   width: 200px;
+  
+   font-size: x-large;
+    display: inline-block; 
+    background-color: #dca96a; 
+    color: white; 
+    padding: 10px 20px; 
+    text-align: center; 
+    text-decoration: none; 
+    border-radius: 8px; 
+    border: none;
+    cursor: pointer; 
+    transition: background-color 0.3s, color 0.3s, box-shadow 0.3s; 
+} 
+  /* Hover effect */
+  .btn-btn-signup:hover {
+    background-color: #cea53f; 
+  }
+  
+.cards-container-heading{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: larger;
+}
+
+ .c {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+
+   } 
+
+  .cards-container {
+    width: 380px;
+    height: 650px;
+    border-radius: 2em;
+    border: 3px solid whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px; 
+    filter: brightness(0.9); 
+    transition: filter 0.2s ease-in-out;
+
+  }
+  .cards-container:hover {
+    filter: brightness(1.1);
+    transform: scale(1.05) translateY(-5px); 
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+  }
+  .content>h1 {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+
+  }
+  .content>p {
+    margin-left: 20px;
+    margin-bottom: 30px;
+    font-size: 20px;
+  }
+  .image {
+   margin-left: 120px;
+
+  }
+
+  .img {
+  
+    width: 65%;
+    height: 80%;
+     border-radius: 12px;  
+    /* Smooth filter transition on hover */
+  }
+  
+  
+  
+
+   

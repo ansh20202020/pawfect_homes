@@ -1,0 +1,130 @@
+/* pets.css */
+
+/* Container for the pet cards */
+.pet-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Three cards per row */
+    gap: 20px; /* Gap between cards */
+    justify-items: center; /* Center items horizontally */
+    margin-top: 40px;
+    padding: 0 20px; /* Padding around the container */
+  }
+  
+  /* Styling for each individual pet card */
+  .pet-view-card {
+    border: 1px solid #ddd; /* Border around each card */
+    border-radius: 10px;
+    overflow: hidden; /* Hide overflow content */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+    background-color: #fff; /* Card background color */
+    transition: transform 0.3s ease-in-out; /* Smooth transition on hover */
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .pet-view-card:hover {
+    transform: translateY(-5px); /* Lift card on hover */
+  }
+  
+  /* Image styling inside the pet card */
+  .pet-card-pic img {
+    width: 100%;
+    height: 200px; /* Fixed height for image */
+    object-fit: cover; /* Ensure image covers entire space */
+    border-bottom: 1px solid #ddd; /* Border below image */
+  }
+  
+  /* Details section styling */
+  .pet-card-details {
+    padding: 16px;
+  }
+  
+  .pet-card-details h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333; /* Dark text color */
+  }
+  
+  .pet-card-details p {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #666; /* Medium text color */
+  }
+  
+  /* Button styling */
+  .show-interest-btn {
+    text-align: center;
+    margin-top: 12px;
+  }
+  
+  .show-interest-btn button {
+    background-color: #4caf50; 
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s ease; 
+    margin-bottom: 10px;
+  }
+  
+  .show-interest-btn button:hover {
+    background-color: #1d7221; 
+  }
+  
+  
+  .popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+    z-index: 1000;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .popup-content {
+    background-color: #fff; /* White background for popup content */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Light shadow */
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .close-btn {
+    background-color: #f44336; /* Red background */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 12px;
+  }
+  
+  .close-btn:hover {
+    background-color: #d32f2f; 
+  }
+  
+  .filter-selection {
+    display: flex;
+    justify-content: flex-end; 
+    margin-top: 20px;
+    margin-right: 40px; 
+  }
+  
+  .filter-selection > select {
+    border-radius: 10px;
+    background-color: antiquewhite;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 5px 5px 5px 5px;
+  }
+  
